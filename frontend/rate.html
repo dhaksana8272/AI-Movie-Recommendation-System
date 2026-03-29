@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rate Movies</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🎬 AI Movie Recommender</div>
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>⭐ Rate a Movie</h2>
+    <input 
+    type="number" 
+    id="rateUserId" 
+    placeholder="Enter your User ID"
+    style="width: 250px; margin-bottom: 15px;"
+>
+
+    <!-- MOVIE DROPDOWN -->
+    <select id="movieSelect">
+        <option value="">Select a movie</option>
+    </select>
+
+    <!-- STAR RATING -->
+    <!-- <div class="stars" id="starContainer">
+        <span onclick="setRating(1)">⭐</span>
+        <span onclick="setRating(2)">⭐</span>
+        <span onclick="setRating(3)">⭐</span>
+        <span onclick="setRating(4)">⭐</span>
+        <span onclick="setRating(5)">⭐</span>
+    </div> -->
+    <div class="star-rating" id="starRating">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+</div>
+
+<p id="ratingText">Select rating</p>
+
+    <button onclick="submitRating()">Submit Rating</button>
+
+</section>
+
+</body>
+</html>

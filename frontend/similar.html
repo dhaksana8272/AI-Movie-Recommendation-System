@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Similar Movies</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🎬 AI Movie Recommender</div>
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>🎬 Find Similar Movies</h2>
+
+    <input 
+        type="text" 
+        id="similarInput" 
+        placeholder="Enter movie name..." 
+        onkeyup="searchForSimilar()" 
+        style="width:300px;"
+    >
+</section>
+<div id="loader" class="loader" style="display: none;"></div>
+<!-- SIMILAR MOVIES -->
+<section class="section">
+    <h2>✨ Similar Movies</h2>
+    <div id="similarMoviesGrid" class="movie-grid"></div>
+</section>
+<!-- SEARCH RESULTS -->
+<section class="section">
+    <div id="similarSearchGrid" class="movie-grid"></div>
+</section>
+
+
+
+</body>
+</html>

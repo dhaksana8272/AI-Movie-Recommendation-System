@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personalized Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🎬 AI Movie Recommender</div>
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+<div id="loader" class="loader" style="display: none;"></div>
+<section class="section">
+    <h2>🎯 Get Your Recommendations</h2>
+
+    <!-- USER ID INPUT -->
+    <input 
+        type="number" 
+        id="userIdInput" 
+        placeholder="Enter your User ID" 
+        style="width: 250px;"
+    >
+
+    <button onclick="getRecommendations()">Get Recommendations</button>
+
+    <p style="margin-top:10px; font-size:14px;">
+        ℹ️ Your User ID is given during registration
+    </p>
+
+</section>
+
+<section class="section">
+    <div id="recommendGrid" class="movie-grid"></div>
+</section>
+
+</body>
+</html>

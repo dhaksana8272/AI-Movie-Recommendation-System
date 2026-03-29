@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Search Movies</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">🎬 AI Movie Recommender</div>
+
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<!-- TITLE -->
+<section class="section">
+    <h2>🔍 Search Movies</h2>
+
+    <!-- SEARCH BOX -->
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Enter movie name..." 
+        onkeyup="searchMovies()" 
+        style="width: 300px;"
+    >
+</section>
+<div id="loader" class="loader" style="display: none;"></div>
+<!-- RESULTS -->
+<section class="section">
+    <div id="searchGrid" class="movie-grid"></div>
+</section>
+
+</body>
+</html>

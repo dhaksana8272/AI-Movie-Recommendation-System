@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mood Based Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">🎬 AI Movie Recommender</div>
+    <nav>
+        <a href="dashboard.html">Home</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<section class="section">
+    <h2>🎭 How are you feeling today?</h2>
+
+    <div class="mood-grid">
+
+        <div class="mood-card" onclick="selectMood('happy')">😊 Happy</div>
+        <div class="mood-card" onclick="selectMood('sad')">😢 Sad</div>
+        <div class="mood-card" onclick="selectMood('excited')">🔥 Excited</div>
+        <div class="mood-card" onclick="selectMood('relaxed')">😴 Relaxed</div>
+        <div class="mood-card" onclick="selectMood('romantic')">😍 Romantic</div>
+        <div class="mood-card" onclick="selectMood('thriller')">😱 Thriller</div>
+        <!-- NEW ONES -->
+    <div class="mood-card" onclick="selectMood('horror')">👻 Horror</div>
+    <div class="mood-card" onclick="selectMood('animation')">🎨 Animation</div>
+    <div class="mood-card" onclick="selectMood('adventure')">🧭 Adventure</div>
+    <div class="mood-card" onclick="selectMood('comedy')">😂 Comedy</div>
+    <div class="mood-card" onclick="selectMood('action')">💥 Action</div>
+    <div class="mood-card" onclick="selectMood('drama')">🎭 Drama</div>
+    </div>
+</section>
+<div id="loader" class="loader" style="display: none;"></div>
+<section class="section">
+    <h2>🎬 Recommended for You</h2>
+    <div id="moodGrid" class="movie-grid"></div>
+</section>
+
+</body>
+</html>

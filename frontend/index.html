@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Movie Recommender</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">🎬 AI Movie Recommender</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div id="toastContainer"></div>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+
+        <!-- LEFT: SLIDER -->
+        <div class="slider">
+
+            <div class="slide active">
+                <h2>Personalized AI Recommendations</h2>
+                <p>
+                    Our <span class="highlight">deep learning</span>–powered recommendation engine analyzes your viewing
+                    history, ratings,
+                    and preferences to deliver highly <span class="highlight">personalized movie suggestions</span>
+                    tailored specifically
+                    to your taste, ensuring a unique and <span class="highlight">engaging experience </span> every time
+                    you visit.
+                </p>
+            </div>
+
+            <div class="slide">
+                <h2>Mood Based Suggestions</h2>
+                <!-- <p>
+                    Select your current mood and let our intelligent system recommend movies that match
+                    your emotions. Whether you're feeling happy, relaxed, romantic, or adventurous,
+                    we ensure the perfect movie experience for every moment.
+                </p> -->
+                <p>
+                    Select your current <span class="highlight">mood</span> and let our intelligent system recommend
+                    movies that match your <span class="highlight">emotions</span>. Whether you're feeling
+                    <span class="highlight">happy</span>, <span class="highlight">relaxed</span>,
+                    <span class="highlight">romantic</span>, or <span class="highlight">adventurous</span>,
+                    we ensure the <span class="highlight">perfect movie experience</span> for every moment.
+                </p>
+            </div>
+
+            <div class="slide">
+                <h2>Trending Movies</h2>
+                <p>
+                    Stay updated with the most <span class="highlight">popular and trending movies</span> based on real
+                    user activity
+                    and ratings. Discover what audiences around the world are watching and never miss
+                    out on the <span class="highlight">latest hits and classics.</span>
+                </p>
+            </div>
+
+            <div class="slide">
+                <h2>Explainable AI</h2>
+                <p>
+                    Unlike traditional systems, our platform provides <span class="highlight">transparent
+                        recommendations </span>by
+                    explaining why each movie is suggested, based on your <span class="highlight">preferences</span>,
+                    <span class="highlight">similar users</span>,
+                    and viewing <span class="highlight">patterns—building trust</span>and clarity in AI decisions.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT: LOGIN BOX -->
+        <div class="auth-box">
+
+            <!-- LOGIN FORM -->
+            <div id="loginBox">
+                <h3>Login</h3>
+
+                <input type="email" id="email" placeholder="Email">
+                <input type="password" id="password" placeholder="Password">
+
+                <button onclick="login()">Login</button>
+
+                <p class="link" onclick="showRegister()">New user? Create account</p>
+            </div>
+
+            <!-- REGISTER FORM -->
+            <div id="registerBox" style="display:none;">
+                <h3>Register</h3>
+
+                <input type="text" id="reg_username" placeholder="Username">
+                <input type="email" id="reg_email" placeholder="Email">
+                <input type="password" id="reg_password" placeholder="Password">
+
+                <button onclick="register()">Register</button>
+
+                <p class="link" onclick="showLogin()">Already have account?</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <!-- <section id="about" class="section">
+        <div class="sildeabout">
+        <h2>About Us</h2>
+        <p>
+            This AI-powered recommendation system uses Deep Learning to provide
+            personalized movie suggestions based on user behavior, preferences,
+            and mood.
+        </p>
+        </div>
+    </section> -->
+    <section id="about" class="section">
+
+        <div class="info-box">
+            <h2>About Us</h2>
+
+            <p>
+                Our platform is designed to enhance the movie discovery experience using advanced
+                artificial intelligence techniques. By analyzing user behavior, preferences, and
+                interaction patterns, the system generates personalized recommendations that
+                continuously adapt to individual tastes.
+            </p>
+            <p>
+                In addition to traditional recommendation approaches, the system incorporates
+                mood-based suggestions and explainable AI features. This allows users not only
+                to receive relevant movie recommendations but also to understand the reasoning
+                behind each suggestion, making the experience more meaningful and reliable.
+            </p>
+
+            <p>
+                The goal of this project is to build a smart and efficient recommendation system
+                that improves user engagement while demonstrating the practical application of
+                deep learning in real-world scenarios.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+
+        <h2>Our Features</h2>
+
+        <div class="services">
+
+            <div class="card" onclick="goToApp()">
+                🎯 Personalized Recommendations
+            </div>
+
+            <div class="card" onclick="goToApp()">
+                🎭 Mood Based Recommendations
+            </div>
+
+            <div class="card" onclick="goToApp()">
+                🔥 Trending Movies
+            </div>
+
+            <div class="card" onclick="goToApp()">
+                🧠 Explainable AI
+            </div>
+
+            <div class="card" onclick="goToApp()">
+                🎬 Genre Filtering
+            </div>
+
+            <div class="card" onclick="goToApp()">
+                ⭐ Rating System
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <div class="info-grid">
+
+            <div class="info-card">
+                <h3>🎬 Action Movies</h3>
+                <p>
+                    Experience high-energy scenes, thrilling chases, and intense storytelling
+                    that keeps you on the edge of your seat from start to finish.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>😂 Comedy Movies</h3>
+                <p>
+                    Lighten your mood with entertaining and humorous content designed to reduce
+                    stress and bring joy to your everyday life.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>❤️ Romantic Movies</h3>
+                <p>
+                    Dive into emotional stories that explore love, relationships, and human
+                    connections in a meaningful and heartwarming way.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <h3>🤖 AI Recommendations</h3>
+                <p>
+                    Our intelligent system analyzes your preferences and behavior to predict
+                    and recommend movies you are most likely to enjoy.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact Us</h2>
+        <p>Email: support@ai-movies.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+</body>
+
+</html>

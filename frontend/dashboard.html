@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">🎬 User Dashboard</div>
+
+        <nav>
+            <a href="dashboard.html">Home</a>
+            <a href="#features">Features</a>
+            <a href="#contact">Contact</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </nav>
+    </header>
+
+    <!-- WELCOME -->
+    <section class="section">
+        <h2>Welcome to Your Dashboard</h2>
+        <p>Explore all features of the AI Recommendation System</p>
+        <button onclick="openFeature('favorites.html')">❤️ Favorites</button>
+    </section>
+    <section class="section">
+
+    <h2>Explore Movies</h2>
+
+    <div class="services">
+
+        <div class="card" onclick="openFeature('all_movies.html')">
+            🎬 See All Movies
+        </div>
+
+        <div class="card" onclick="openFeature('search.html')">
+            🔍 Search a Movie
+        </div>
+
+        <div class="card" onclick="openFeature('genre.html')">
+            🎭 Search by Genre
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- FEATURES -->
+    <section id="features" class="section">
+
+        <h2>Features</h2>
+
+        <div class="services">
+
+            <div class="card" onclick="openFeature('recommendations.html')">
+                🎯 Personalized Recommendations
+            </div>
+
+            <div class="card" onclick="openFeature('mood.html')">
+                🎭 Mood Based Recommendations
+            </div>
+
+            <div class="card" onclick="openFeature('trending.html')">
+                🔥 Trending Movies
+            </div>
+
+            <div class="card" onclick="openFeature('explain.html')">
+                🧠 Explainable AI
+            </div>
+
+            <div class="card" onclick="openFeature('similar.html')">
+                🎬 Similar Movie Search
+            </div>
+
+            <div class="card" onclick="openFeature('rate.html')">
+                ⭐ Rate Movies
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Email: support@ai-movies.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+</body>
+
+</html>

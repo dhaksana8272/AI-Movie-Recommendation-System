@@ -1,0 +1,435 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+    color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    margin: 0 15px;
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+/* NAV HOVER ANIMATION */
+.navbar a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #6a5acd;
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 60px;
+}
+
+/* SLIDER */
+.slider {
+    width: 50%;
+}
+
+.slide {
+    display: none;
+    background: rgba(255, 255, 255, 0.5);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 30px rgba(106, 90, 205, 0.2);
+    animation: fadeIn 1s ease;
+}
+
+.slide.active {
+    display: block;
+}
+
+/* AUTH BOX */
+.auth-box {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 30px rgba(106, 90, 205, 0.3);
+}
+
+/* INPUT */
+input {
+    display: block;
+    margin: 12px 0;
+    padding: 12px;
+    width: 260px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.8);
+}
+
+/* BUTTON (NEON STYLE) */
+button {
+    padding: 12px;
+    width: 100%;
+    background: linear-gradient(45deg, #6a5acd, #00c6ff);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* NEON GLOW EFFECT */
+button:hover {
+    box-shadow: 0 0 15px #6a5acd, 0 0 30px #00c6ff;
+    transform: scale(1.05);
+}
+
+/* LINKS */
+.link {
+    color: #6a5acd;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px;
+    text-align: center;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* SERVICE CARD */
+.card {
+    padding: 25px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 30px rgba(106, 90, 205, 0.3);
+}
+
+/* INFO GRID */
+/* .info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+} */
+ .info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 🔥 forces 4 in one row */
+    gap: 20px;
+    width: 90%;
+    margin: auto;
+}
+
+/* INFO CARD */
+/* .info-card {
+    padding: 25px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    box-shadow: 0 0 20px #6a5acd;
+} */
+ .info-card {
+    padding: 25px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    transition: all 0.3s ease;
+    color: #1a1a1a;
+    text-align: center;
+}
+
+/* Title */
+.info-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #4b0082;
+}
+
+/* Description */
+.info-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/* Hover Effect 🔥 */
+.info-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 25px rgba(106, 90, 205, 0.6);
+}
+
+/* CONTACT */
+#contact {
+    background: rgba(255,255,255,0.3);
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOVIE GRID */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 20px;
+}
+
+/* MOVIE CARD */
+.movie-card {
+    background: rgba(255,255,255,0.5);
+    border-radius: 20px;
+    padding: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.movie-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #6a5acd;
+}
+
+/* MOVIE IMAGE */
+.movie-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TITLE */
+.movie-title {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* DETAILS */
+.movie-info {
+    font-size: 14px;
+    color: #333;
+}
+#searchInput {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+.movie-id {
+    font-size: 13px;
+    color: #555;
+}
+
+/* MOOD GRID */
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* MOOD CARD */
+.mood-card {
+    padding: 20px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 18px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.5);
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.mood-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #8a2be2;
+}
+
+.movie-gride {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+}
+
+.stars span {
+    font-size: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.stars span:hover {
+    transform: scale(1.2);
+}
+
+.star-rating {
+    display: flex;
+    gap: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.star-rating span {
+    color: #bbb;
+    transition: 0.3s;
+}
+
+.star-rating span:hover {
+    transform: scale(1.3);
+}
+
+.star-rating span.active {
+    color: #8a2be2;
+    text-shadow: 0 0 10px #8a2be2;
+}
+
+#ratingText {
+    text-align: center;
+    font-size: 16px;
+    color: #444;
+}
+.highlight {
+    color: #8a2be2;
+    font-weight: bold;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    margin: 20px auto;
+    width: 80%;
+    color: white;
+    box-shadow: 0 0 25px rgba(138, 43, 226, 0.3);
+    transition: 0.3s;
+}
+
+.glass-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 40px rgba(138, 43, 226, 0.6);
+}
+
+/* OPTIONAL spacing */
+.about-card p {
+    margin-top: 15px;
+    line-height: 1.6;
+}
+/* .info-box {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 30px;
+    border-radius: 20px;
+    width: 60%;
+    margin: 40px auto;
+    backdrop-filter: blur(10px);
+} */
+ .info-box {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 40px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 1000px;
+    min-height: 250px;
+    margin: 40px auto;
+    backdrop-filter: blur(10px);
+}
+.loader {
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #6a5acd;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 40px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+#toastContainer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+.toast {
+    background: #6a5acd;
+    color: white;
+    padding: 12px 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+    min-width: 200px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    animation: slideIn 0.3s ease;
+}
+
+.toast.success {
+    background: #28a745;
+}
+
+.toast.error {
+    background: #dc3545;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
